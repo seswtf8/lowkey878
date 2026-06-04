@@ -1,0 +1,9 @@
+# wrangler.toml - پنل اصلی VPN
+name = "vpn-panel"
+main = "worker.js"
+compatibility_date = "2024-01-01"
+
+[[kv_namespaces]]
+binding = "VPN_KV"
+id = "YOUR_KV_NAMESPACE_ID"
+# preview_id = "YOUR_PREVIEW_KV_ID"  # اختیاری برای محیط dev

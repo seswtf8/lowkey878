@@ -1,0 +1,9 @@
+# wrangler-bot.toml - ربات تلگرام
+name = "vpn-telegram-bot"
+main = "telegram-bot.js"
+compatibility_date = "2024-01-01"
+
+# از همان KV پنل اصلی استفاده می‌کند!
+[[kv_namespaces]]
+binding = "VPN_KV"
+id = "YOUR_KV_NAMESPACE_ID"
